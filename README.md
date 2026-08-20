@@ -74,6 +74,7 @@ cd cifar-10-image-classification
 pip install -r requirements.txt
 
 # Run Jupyter Notebook
+jupyter notebook
 ```
 
 ---
